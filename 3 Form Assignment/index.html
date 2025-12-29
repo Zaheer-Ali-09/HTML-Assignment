@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3-Form-Assignment</title>
+</head>
+
+<body>
+    <!-- First Form Profile Form -->
+    <h1>SuperHero Profile Form</h1>
+    <label>Name :</label><input type="text" placeholder="Enter Your Name" /><br /><br />
+    <label>DOB :</label><input type="datetime" placeholder="Enter Your Brithday" /><br /><br />
+    <label for="">Gender :</label>
+    <input type="radio" id="html" name="fav_language" value="HTML" />
+    <label for="html">MALE</label>
+    <input type="radio" id="css" name="fav_language" value="CSS" />
+    <label for="css">FEMALE</label>
+    <input type="radio" id="javascript" name="fav_language" value="JavaScript" />
+    <label for="javascript">OTHER</label><br /><br />
+    <label for="">Upload CV</label>
+    <input type="file" name="" id="" /><br /><br />
+    <button>Submit</button>
+    <h2>Select Your Superpowers:</h2>
+    <form>
+        <label>
+            <input type="checkbox" name="powers" value="Super Strength"> Super Strength
+        </label><br>
+        <label>
+            <input type="checkbox" name="powers" value="Invisibility"> Invisibility
+        </label><br>
+        <label>
+            <input type="checkbox" name="powers" value="Flight"> Flight
+        </label><br>
+        <label>
+            <input type="checkbox" name="powers" value="Telepathy"> Telepathy
+        </label><br>
+        <label>
+            <input type="checkbox" name="powers" value="Speed"> Speed
+        </label><br>
+
+        <h2>Choose Your Sidekick:</h2>
+        <select name="sidekick">
+            <option value="">Select a Sidekick</option>
+            <option value="Robin">Robin</option>
+            <option value="AI Bot">AI Bot</option>
+            <option value="Talking Dog">Talking Dog</option>
+            <option value="Alien Friend">Alien Friend</option>
+        </select>
+
+        <br><br>
+        <h2>Set Your Power Level:</h2>
+        <label for="powerLevel">Power Level (1-100):</label>
+        <input type="range" id="powerLevel" name="powerLevel" min="1" max="100" value="50"
+            oninput="powerOutput.value = powerLevel.value">
+        <output id="powerOutput">50</output>
+
+        <h2>Describe Your Superhero Origin Story:</h2>
+        <textarea name="originStory" rows="5" cols="40" placeholder="How did you become a superhero?"></textarea><br />
+        <button type="submit">Submit</button>
+
+        <h2>Mission Selection Form</h2>
+
+        <form>
+            <!-- Dropdown: Choose a Mission -->
+            <label for="mission">Choose a Mission:</label>
+            <select id="mission" name="mission">
+                <option value="rescue">Rescue</option>
+                <option value="space-battle">Space Battle</option>
+                <option value="underwater-quest">Underwater Quest</option>
+            </select>
+            <br><br>
+
+            <!-- Hidden Input: Secret Code (Pre-filled) -->
+            <input type="hidden" name="secretCode" value="SUPER123">
+
+            <!-- Email Input: Enter Superhero Email -->
+            <label for="email">Enter Superhero Email:</label>
+            <input type="email" id="email" name="email" placeholder="hero@example.com" required>
+            <br><br>
+
+            <!-- Number Input: Enter Years of Experience -->
+            <label for="experience">Enter Years of Experience:</label>
+            <input type="number" id="experience" name="experience" min="0" max="100" required>
+            <br><br>
+
+            <!-- Submit Button -->
+            <button type="submit">Submit Mission</button>
+            <h2>Login Form</h2>
+    
+            <form>
+                <!-- Email Input -->
+                <label for="email">Enter Email:</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                <br><br>
+        
+                <!-- Password Input -->
+                <label for="password">Enter Password:</label>
+                <input type="password" id="password" name="password" required>
+                <br><br>
+        
+                <!-- Submit Button -->
+                <button type="submit">Login</button>
+            </form>
+            <form>
+                <fieldset>
+                    <legend>Superhero Profile</legend>
+        
+                    <h3>Set Your Power Level:</h3>
+                    <label for="powerLevel">Power Level (1-100):</label>
+                    <input type="range" id="powerLevel" name="powerLevel" min="1" max="100" value="50" oninput="powerOutput.value = powerLevel.value">
+                    <output id="powerOutput">50</output>
+        
+                    <h3>Describe Your Superhero Origin Story:</h3>
+                    <textarea name="originStory" rows="5" cols="40" placeholder="How did you become a superhero?"></textarea>
+        
+                    <br><br>
+                    <button type="submit">Submit Profile</button>
+                </fieldset>
+            </form>
+            
+   <!--ALL The Best Work -->
+   <h1>All Best Work</h1>
+        
+</body>
+
+</html>
